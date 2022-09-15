@@ -1,1 +1,0 @@
-# [some docker commands](https://github.com/Brigant/notes/wiki/Docker-comands)
