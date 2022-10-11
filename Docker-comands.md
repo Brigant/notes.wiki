@@ -17,7 +17,9 @@ Use for login in own dockerhub repository
 ```
 docker login
 ```
-
+sometime you need to download gnupg2 and pass packages to successful login. So use 
+`sudo apt install gnupg2 pass`
+ 
 If you are already log in in your dockerhub, you can push an image into some repository
 ```
 docker push YOUR_DOCKERHUB_LOGIN/study-checker:1.0 
